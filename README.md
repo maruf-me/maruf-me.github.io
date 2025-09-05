@@ -1,30 +1,83 @@
-# Portfolio
+# Personal Portfolio - MD Maruf Hossain
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+## 👨‍💻 About Me
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/devschapy-texbazar/v0-portfolio)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/0WfhLkPYQdk)
+> **"The efficiency of one, the talent of three. Why look elsewhere?"**
 
-## Overview
+I'm **Maruf Hossain**, an experienced front-end engineer with **4+ years** in **JavaScript** development, specializing in **React.js**, **Next.js**, and **Vue.js**. I build high-performance web applications with a strong focus on UX design and user psychology.
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+I enjoy the challenge of transforming complex design concepts into functional web applications and working collaboratively with other developers and designers.
 
-## Deployment
+## 🚀 Working Experience
 
-Your project is live at:
+| Position | Company | Duration |
+|----------|---------|----------|
+| **Software Engineer** | Codemoly | 2025 - Present |
+| **Front-End Developer** | Texbazar LTD | 2024 - 2025 |
+| **Web Developer** | Hishabee LTD | 2022 - 2024 |
 
-**[https://vercel.com/devschapy-texbazar/v0-portfolio](https://vercel.com/devschapy-texbazar/v0-portfolio)**
+## 🛠️ Technology Stack
 
-## Build your app
+### Frontend Technologies
+- **JavaScript** & **TypeScript**
+- **React.js** & **Next.js**
+- **Vue.js** & **Nuxt.js**
+- **Astro.js** (Static Site Generation)
+- **Redux** & **Zustand** (State Management)
+- **Chart.js** (Data Visualization)
 
-Continue building your app on:
+### UI/UX & Styling
+- **Tailwind CSS** & **SCSS**
+- **Bootstrap** & **Material UI**
+- **Ant Design** & **Vuetify**
+- **PrimeVue** & **PrimeFlex**
 
-**[https://v0.dev/chat/projects/0WfhLkPYQdk](https://v0.dev/chat/projects/0WfhLkPYQdk)**
+### Development Tools
+- **Docker** & **Git**
+- **GitHub Codespaces** & **GitLab** & **Bitbucket**
+- **Cursor AI IDE** & **VS Code** & **WebStorm** 
+- **Postman** & **Figma**
 
-## How It Works
+### Deployment & Cloud
+- **Vercel** & **Netlify**
+- **Yarn** & **PowerShell**
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+## 💼 Featured Projects
+
+### 1. **Texbazar** - Texbazar B2B Textile Marketplace 
+- **Live Demo**: [Texbazar.com](https://texbazar.com)
+- **Technology Stack**: Next.js, TypeScript, Chart.js, Pusher.js, Tailwind CSS, Zustand, React Hook Form, SSR, Framer Motion
+- **Responsibility**:
+  - Building Responsive designs with React & NextJS.
+  - Managing complex and deep layout tree.
+  - Collaborating with the design and back-end team.
+  - Form submission and mutation with react-form-hook, zod & server actions.
+
+### 2. **Manshir** - Manshir - Property Marketplace
+- **Live Demo**: [manshir.com](https://manshir.com/)
+- **Technology Stack**: Next.js, TypeScript, Tailwind CSS, Zustand, Server Action, Pusher.js
+- **Responsibility**:
+  - Building Responsive designs with React & NextJS.
+  - Managing complex and deep layout tree.
+  - Collaborating with the design and back-end team.
+
+
+### 4. **Distributor Management (Paikari)** - Business Management System
+- **Live Demo**: [hishabee.io/paikari](https://hishabee.io/paikari)
+- **Technology Stack**: TypeScript, Next.js, RTK Query, Redux Toolkit, React Hook Form, Tailwind CSS, Material UI
+- **Features**:
+  - Advanced state management with RTK Query
+  - Form handling with React Hook Form
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs?username=maruf-me&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark)
+
+## 🌐 Connect With Me
+
+- **Portfolio**: [Marufme](https://www.marufme.com)
+- **Facebook**: [Marufme](https://www.facebook.com/marufme.dev)
+- **LinkedIn**: [Marufme](https://www.linkedin.com/in/marufme)
+- **GitHub**: [Marufme](https://www.github.com/maruf-me)
+
